@@ -1,11 +1,12 @@
-# LeetCode Python — 60 Medium Problems
+# LeetCode Python — 60 Problems
 
-A learning repository of 60 LeetCode Medium solutions in Python 3.
-
-Solutions are grouped by topic. Each file includes an approach and complexity analysis.
+A collection of 60 Python solutions for LeetCode practice, organized by topic.
 
 ## Progress
-- [x] First 10 solutions committed
-- [ ] 50 more solutions
+- [x] 60 Python solution files committed to GitHub
+- [ ] Submit and verify each solution on LeetCode
 
-Run each solution with the corresponding LeetCode test cases. These files are study solutions; they are not submitted to LeetCode automatically.
+Each file contains a LeetCode-compatible solution class. Some linked-list and graph problems rely on the standard `ListNode` or `Node` definitions supplied by LeetCode.
+
+**Note:** Committing code to GitHub does not submit it to LeetCode. Use the corresponding problem page to run test cases and submit each solution.
+
